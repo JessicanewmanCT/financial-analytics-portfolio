@@ -18,6 +18,18 @@ I am a financial analyst based in Monroe, Connecticut, specializing in financial
 
 This portfolio showcases practical financial analysis tools, dashboards and reporting solutions using fictional business data.
 
+### Month-End Financial Forecasting – Excel
+
+An Excel-based forecasting tool using fictional business data to demonstrate month-end cost forecasting and financial reporting.
+
+**Skills demonstrated:**
+- Financial forecasting
+- Cost analysis
+- Excel formulas
+- Financial reporting
+
+[View Excel Workbook](Jessica-Newman-Month-End-Forecast.xlsx)
+
 ## Professional Links
 
 - [Personal Website](https://jessica-newman.org/)
